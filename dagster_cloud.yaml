@@ -1,0 +1,5 @@
+locations:
+- code_source:
+    package_name: my_dg_testing.definitions
+  working_directory: ./src/
+  location_name: my-project
